@@ -33,7 +33,7 @@
     <use xlink:href="#spark" x="688" y="313" class="glint"/>
     <use xlink:href="#spark" x="548" y="198" class="glint late" fill="#D8FF00"/>
     <path d="M650 46h0M729 148h0M842 53h0M964 35h0M1160 149h0M1088 163h0M997 191h0M1129 233h0M1030 209h0M995 252h0M951 220h0M730 266h0M774 304h0M620 265h0M449 219h0M375 175h0" stroke="#F2F0EC" stroke-width="5" stroke-linecap="round"/>
-    <path d="M557 23h0M713 24h0M793 104h0M702 197h0M644 175h0M782 186h0M619 311h0M541 301h0M524 243h0M340 215h0M1067 25h0M1007 180h0M1136 112h0M1081 237h0M1100 75h0M825 27h0M557 343h0M478 168h0M1182 208h0M589 213h0M922 21h0" stroke="#F2F0EC" stroke-width="3" stroke-linecap="round"/>
+    <path d="M557 23h0M713 24h0M793 104h0M702 197h0M644 175h0M782 186h0M619 311h0M549 261h0M524 243h0M340 215h0M1067 25h0M1007 180h0M1136 112h0M1081 237h0M1100 75h0M825 27h0M632 347h0M478 168h0M1182 208h0M589 213h0M922 21h0" stroke="#F2F0EC" stroke-width="3" stroke-linecap="round"/>
   </g>
   <!-- A small ringed planet. -->
   <g transform="translate(717 75) rotate(-28)">
@@ -61,7 +61,7 @@
     <path transform="translate(17 3)" d="M1094 53l12-9m-5 23 14-3m-32-23 5-11" stroke="#D8FF00" stroke-linecap="round" stroke-width="4"/>
   </g>
   <g class="suit">
-    <path d="M808 157C742 117 645 293 603 215S745 182 697 257C643 340 487 310 441 400" fill="none" stroke="#F2F0EC" stroke-width="5" stroke-linecap="round"/>
+    <path d="M808 157C742 117 645 293 603 215S745 182 697 257C643 340 552 309 516 423" fill="none" stroke="#F2F0EC" stroke-width="5" stroke-linecap="round"/>
     <g transform="translate(871 179) rotate(21) scale(.9)" fill="#F2F0EC" stroke="#141414" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
       <!-- Pack, coupler and far arm -->
       <rect x="-81" y="-45" width="65" height="108" rx="15" fill="#D8FF00"/>

@@ -1,9 +1,11 @@
-<a href="https://yeocak.com/en/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/orbit-still.png">
-    <img src="./assets/orbit.svg" width="100%" alt="Yunus Emre Ocak · AI Harness Engineer">
-  </picture>
-</a>
+<p>
+  <a href="https://yeocak.com/en/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/orbit-still.png">
+      <img src="./assets/orbit.svg" width="100%" alt="Yunus Emre Ocak · AI Harness Engineer">
+    </picture>
+  </a>
+</p>
 
 An agent taps a button. The screen looks right. **Did the app send the right data?**
 
